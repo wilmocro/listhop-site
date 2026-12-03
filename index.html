@@ -22,7 +22,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="ListHop logo with the tagline List it once. Hop it everywhere.">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ListHop", "applicationCategory": "BrowserApplication", "operatingSystem": "Chrome, Edge, Brave", "description": "Chrome extension that fills Facebook Marketplace and Vinted listing forms from your eBay listings.", "url": "https://wilmocro.github.io/listhop-site/", "image": "https://wilmocro.github.io/listhop-site/og.png", "offers": {"@type": "Offer", "price": "2.99", "priceCurrency": "GBP", "description": "First 10 cross-listings free, then £2.99 per month"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this allowed?", "acceptedAnswer": {"@type": "Answer", "text": "ListHop works in your own logged-in browser and never publishes for you. Each website has its own terms about automation, so please check them and use ListHop responsibly."}}, {"@type": "Question", "name": "Which sites does it work with?", "acceptedAnswer": {"@type": "Answer", "text": "eBay (UK, US, Australia, Canada, Germany, France, Italy, Spain, Ireland and Netherlands), Facebook Marketplace and the main Vinted country sites."}}, {"@type": "Question", "name": "Does it work on my phone?", "acceptedAnswer": {"@type": "Answer", "text": "No. It's a desktop extension for Chrome, Edge and Brave."}}, {"@type": "Question", "name": "What if a field isn't filled in?", "acceptedAnswer": {"@type": "Answer", "text": "You'll see which ones in the ListHop panel, each with a Copy button. Category, brand and size on Vinted are usually picked by you."}}, {"@type": "Question", "name": "What about videos?", "acceptedAnswer": {"@type": "Answer", "text": "If your eBay listing's video is available as a normal file, ListHop copies it too. Some eBay videos are streamed in pieces and can't be copied, and the panel tells you when that happens."}}, {"@type": "Question", "name": "What counts as a cross-listing?", "acceptedAnswer": {"@type": "Answer", "text": "One click of Auto-fill for one saved listing on one site. Trying the same listing again on the same site doesn't count twice."}}, {"@type": "Question", "name": "Can you see my listings?", "acceptedAnswer": {"@type": "Answer", "text": "No. Your listings and settings are stored in your browser. See the privacy policy."}}, {"@type": "Question", "name": "How do I cancel?", "acceptedAnswer": {"@type": "Answer", "text": "Click the ListHop icon in your browser toolbar and choose Manage or cancel subscription. You can also email us and we'll help."}}]}]</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ListHop", "applicationCategory": "BrowserApplication", "operatingSystem": "Chrome, Edge, Brave", "description": "Chrome extension that fills Facebook Marketplace and Vinted listing forms from your eBay listings, with an optional add-on that ends listings on the other sites when an item sells.", "url": "https://wilmocro.github.io/listhop-site/", "image": "https://wilmocro.github.io/listhop-site/og.png", "offers": [{"@type": "Offer", "name": "ListHop", "price": "2.99", "priceCurrency": "GBP", "description": "First 10 cross-listings free, then £2.99 per month"}, {"@type": "Offer", "name": "ListHop + Auto-delist", "price": "4.98", "priceCurrency": "GBP", "description": "£2.99 plus £1.99 per month for the Auto-delist add-on"}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this allowed?", "acceptedAnswer": {"@type": "Answer", "text": "ListHop works in your own logged-in browser and never publishes for you. Each website has its own terms about automation, so please check them and use ListHop responsibly."}}, {"@type": "Question", "name": "Which sites does it work with?", "acceptedAnswer": {"@type": "Answer", "text": "eBay (UK, US, Australia, Canada, Germany, France, Italy, Spain, Ireland and Netherlands), Facebook Marketplace and the main Vinted country sites."}}, {"@type": "Question", "name": "Does it work on my phone?", "acceptedAnswer": {"@type": "Answer", "text": "No. It's a desktop extension for Chrome, Edge and Brave."}}, {"@type": "Question", "name": "What if a field isn't filled in?", "acceptedAnswer": {"@type": "Answer", "text": "You'll see which ones in the ListHop panel, each with a Copy button. Category, brand and size on Vinted are usually picked by you."}}, {"@type": "Question", "name": "What about videos?", "acceptedAnswer": {"@type": "Answer", "text": "If your eBay listing's video is available as a normal file, ListHop copies it too. Some eBay videos are streamed in pieces and can't be copied, and the panel tells you when that happens."}}, {"@type": "Question", "name": "What counts as a cross-listing?", "acceptedAnswer": {"@type": "Answer", "text": "One click of Auto-fill for one saved listing on one site. Trying the same listing again on the same site doesn't count twice."}}, {"@type": "Question", "name": "Can you see my listings?", "acceptedAnswer": {"@type": "Answer", "text": "No. Your listings and settings are stored in your browser. See the privacy policy."}}, {"@type": "Question", "name": "How does Auto-delist spot a sale?", "acceptedAnswer": {"@type": "Answer", "text": "eBay item pages are checked every 15 minutes. Your Facebook Selling page and your Vinted profile are checked about once an hour in background tabs. Facebook only counts it as sold once you press “Mark as sold” there."}}, {"@type": "Question", "name": "Can Auto-delist end the wrong listing?", "acceptedAnswer": {"@type": "Answer", "text": "It matches listings by the link saved when you publish through ListHop. For older listings it matches by title, and it skips any title that appears more than once. Start with “Ask me first” so you confirm each one."}}, {"@type": "Question", "name": "Does Auto-delist work when my computer is off?", "acceptedAnswer": {"@type": "Answer", "text": "No. Chrome has to be open on your computer, because the ending happens in background tabs on the real websites while you’re signed in."}}, {"@type": "Question", "name": "How do I cancel?", "acceptedAnswer": {"@type": "Answer", "text": "Click the ListHop icon in your browser toolbar and choose Manage or cancel subscription. You can also email us and we'll help."}}]}]</script>
 </head>
 <body>
 <nav>
@@ -32,6 +32,7 @@
       <li><a href="index.html#how">How it works</a></li>
       <li><a href="index.html#features">Features</a></li>
       <li><a href="index.html#status">Status icons</a></li>
+      <li><a href="index.html#auto-delist">Auto-delist</a></li>
       <li><a href="index.html#pricing">Pricing</a></li>
       <li><a href="index.html#faq">FAQ</a></li>
     </ul>
@@ -49,7 +50,7 @@
         <a class="btn btn-primary" href="CHROME_STORE_URL">Add to Chrome, it’s free to try</a>
         <a class="btn btn-ghost" href="#how">See how it works</a>
       </div>
-      <p class="note">10 free cross-listings, then £2.99 a month · Chrome, Edge and Brave</p>
+      <p class="note">10 free cross-listings, then £2.99 a month · Optional Auto-delist add-on +£1.99 · Chrome, Edge and Brave</p>
       <div class="flow"><span>eBay</span><i>→</i><span>Facebook Marketplace</span><span>Vinted</span></div>
     </div>
 
@@ -120,17 +121,40 @@
       <div class="stat"><span class="dot r">FB</span><h3>Red: not posted</h3><p>Nothing has been filled in for this site yet.</p></div>
       <div class="stat"><span class="dot a">V</span><h3>Amber: filled, not published</h3><p>You’ve run Auto-fill but haven’t published the listing yet.</p></div>
       <div class="stat"><span class="dot g">FB</span><h3>Green: published</h3><p>The listing went live. Click any icon to change its colour by hand.</p></div>
+      <div class="stat"><span class="dot" style="background:#80868b">V</span><h3>Grey: sold or ended</h3><p>Set by Auto-delist when the item has sold and been ended there.</p></div>
     </div>
+  </div>
+</section>
+
+<section id="auto-delist">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Sold it? ListHop ends the rest.</h2>
+      <p>The optional <strong>Auto-delist</strong> add-on stops you selling the same item twice.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>Sold on eBay</h3><p>It’s marked as sold on Facebook Marketplace and hidden (or deleted, your choice) on Vinted.</p></div>
+      <div class="step"><h3>Sold on Facebook or Vinted</h3><p>The eBay listing is ended, and the other site is ended too.</p></div>
+      <div class="step"><h3>You stay in charge</h3><p>Choose “Ask me first” or “End automatically”. Every action is listed in the ListHop window, with a notification if something needs you.</p></div>
+    </div>
+    <p class="note" style="max-width:760px;margin:20px auto 0;text-align:center">eBay is checked every 15 minutes, and your Facebook and Vinted pages about once an hour, in background tabs in your own logged-in browser (Chrome must be open on your computer). Facebook only knows an item has sold once you press “Mark as sold” there. The grey FB/V icon means sold or ended. Early release: it depends on how those sites look today, so start with “Ask me first”.</p>
   </div>
 </section>
 
 <section id="pricing" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head center"><h2>Simple pricing</h2><p>Try it on your own listings before you pay anything.</p></div>
-    <div class="price-card">
-      <div class="big">£2.99<small> / month</small></div>
-      <ul><li>First 10 cross-listings free</li><li>Saving from eBay is always free</li><li>Cancel any time</li></ul>
-      <a class="btn btn-primary" href="CHROME_STORE_URL">Try it free</a>
+    <div style="display:flex;gap:28px;flex-wrap:wrap;justify-content:center;align-items:stretch">
+      <div class="price-card" style="margin:0;flex:1 1 320px">
+        <div class="big">£2.99<small> / month</small></div>
+        <ul><li>First 10 cross-listings free</li><li>Saving from eBay is always free</li><li>Cancel any time</li></ul>
+        <a class="btn btn-primary" href="CHROME_STORE_URL">Try it free</a>
+      </div>
+      <div class="price-card" style="margin:0;flex:1 1 320px">
+        <div class="big">£4.98<small> / month</small></div>
+        <ul><li>Everything in ListHop (£2.99)</li><li>Plus Auto-delist (+£1.99)</li><li>Cancel any time</li></ul>
+        <a class="btn btn-ghost" href="CHROME_STORE_URL">Add Auto-delist</a>
+      </div>
     </div>
   </div>
 </section>
@@ -157,6 +181,9 @@
     <details><summary>What about videos?</summary><p>If your eBay listing's video is available as a normal file, ListHop copies it too. Some eBay videos are streamed in pieces and can't be copied, and the panel tells you when that happens.</p></details>
     <details><summary>What counts as a cross-listing?</summary><p>One click of Auto-fill for one saved listing on one site. Trying the same listing again on the same site doesn't count twice.</p></details>
     <details><summary>Can you see my listings?</summary><p>No. Your listings and settings are stored in your browser. See the <a href="privacy-policy.html">privacy policy</a>.</p></details>
+    <details><summary>How does Auto-delist spot a sale?</summary><p>eBay item pages are checked every 15 minutes. Your Facebook Selling page and your Vinted profile are checked about once an hour in background tabs. Facebook only counts it as sold once you press “Mark as sold” there.</p></details>
+    <details><summary>Can Auto-delist end the wrong listing?</summary><p>It matches listings by the link saved when you publish through ListHop. For older listings it matches by title, and it skips any title that appears more than once. Start with “Ask me first” so you confirm each one.</p></details>
+    <details><summary>Does Auto-delist work when my computer is off?</summary><p>No. Chrome has to be open on your computer, because the ending happens in background tabs on the real websites while you’re signed in.</p></details>
     <details><summary>How do I cancel?</summary><p>Click the ListHop icon in your browser toolbar and choose Manage or cancel subscription. You can also email us and we'll help.</p></details>
     <p class="note">Early release: Facebook and Vinted change their pages, so now and then a field needs filling by hand.</p>
   </div>
