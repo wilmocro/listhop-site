@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wilmocro.github.io/listhop-site/sitemap.xml
